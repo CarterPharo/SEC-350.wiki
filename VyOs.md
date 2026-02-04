@@ -6,4 +6,7 @@ set nat source rule 10 translation address masquerade`
 
 things to remember:
 1: configure [work] commit save (necessary to change vyos settings
-2:
+2:in order to change the password of a user you need to use this command
+set system login user <name> authentication plaintext-password <password>
+3: remote logging
+set system syslog remote <ip> facility authprive level info
