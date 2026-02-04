@@ -12,3 +12,6 @@ input(type="imtcp" port="514")
 client config file
 /etc/rsyslog.d/sec350.conf
 
+drop in file: curl this [url](https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf) and save it to /etc/rsyslog.d
+
+add authpriv.* @<ip> to forward logged identification events
