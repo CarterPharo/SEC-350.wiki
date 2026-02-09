@@ -1,1 +1,1 @@
-[network diagram](https://docs.google.com/drawings/d/1V7uLYBiFOnJAB2hRwhv2g0X9ktQ9DRKzweF5tQVysrc/edit?usp=sharing)
+<img width="1663" height="1305" alt="image" src="https://github.com/user-attachments/assets/cfb765be-d60b-4c71-a8d2-64afd9966737" />
